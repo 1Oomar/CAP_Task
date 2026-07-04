@@ -1,0 +1,11 @@
+{
+  "requires": {
+    "auth": "mocked",
+    "db": {
+      "kind": "sqlite",
+      "credentials": {
+        "database": ":memory:"
+      }
+    }
+  }
+}   

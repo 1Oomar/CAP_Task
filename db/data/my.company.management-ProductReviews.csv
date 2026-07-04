@@ -1,0 +1,4 @@
+ID,reviewer,rating,comment,product_ID
+1a2b3c4d-5678-90ab-cdef-1234567890ab,Alice Smith,5,Flawless performance under load!,bd0f384f-78b6-483d-9d6d-dc6be8003cc4
+5e6f7g8h-90ab-cdef-1234-567890abcdef,Bob Jones,3,Good display but run-time battery life is lacking.,bd0f384f-78b6-483d-9d6d-dc6be8003cc4
+af74e2e7-408f-4847-818f-508b1935bb8f,John doe,4,Keyboard is premium,bd0f384f-78b6-483d-9d6d-dc6be8003cc4
