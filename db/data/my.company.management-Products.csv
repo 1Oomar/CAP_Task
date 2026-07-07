@@ -2,3 +2,7 @@ ID,name,price,category,supplier_ID
 bd0f384f-78b6-483d-9d6d-dc6be8003cc4,Enterprise Laptop Pro,999.99,electronics,7b1e42ba-1234-5678-abcd-ef1234567890
 94639769-bca3-4ee1-9223-0ea57093dcdc,4K Evaluation Monitor,299.99,electronics,ac2d89fa-5678-1234-abcd-fe0987654321
 72a0dbb7-f801-49a7-a977-c4765412cd60,wood,15,material,d3e5dfd6-6f7e-49d8-a8dc-fc59de60d1e1
+209b8ed2-91c4-4330-8d03-9c380f6d3648,Block,10,Models,52e0ffaf-52da-4dcf-82ec-7fbdf47e009b
+12165c1b-f1b8-43cc-b17f-346ec1c42a99,Phone,899,Electronics,,,0,
+f9fca998-fa99-4cbd-a9a7-a4a149f67bbb,Chair,20,Furniture ,,Alex Dunphy,4,Very good quality
+07655ccd-e659-4e1e-971f-8dff38f9d174,Bag,10,Bag,2cd7e4bb-456a-4b5d-8137-3ebee832ed5b

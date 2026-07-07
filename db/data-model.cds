@@ -5,12 +5,9 @@ entity Suppliers {
     name               : String;
     email              : String;
     rating             : Integer;
-    
-    // Flat fields for our input grid
     newProductName     : String; 
     newProductCategory : String;
     newProductPrice    : Decimal(10,2);
-    
     products           : Association to many Products on products.supplier = $self;
 }
 
@@ -22,7 +19,12 @@ entity Products {
     externalRating     : Decimal(3,2);
     averageRating      : Decimal(3,2);
     
-    supplier           : Association to Suppliers; 
+    // 🌟 NEW: Flat fields for inline Review creation
+    newReviewer        : String;
+    newReviewRating    : Integer;
+    newReviewComment   : String;
+
+    supplier           : Association to Suppliers;
     reviews            : Association to many ProductReviews on reviews.product = $self;
 }
 
